@@ -1,0 +1,8 @@
+mavsdk>=4.5
+anthropic
+openai
+google-genai
+python-dotenv
+opencv-python
+numpy
+brotli>=1.2
