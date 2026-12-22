@@ -8,6 +8,7 @@ Free course with a free certificate: https://learn.xeducation.ai/courses/build-a
 |---|---|---|
 | 13. ROS 2 + PX4 for beginners | [`13-ros2-px4/`](13-ros2-px4/) | https://youtu.be/-oroXuus-3I |
 | 18. An AI agent flies a drone: Claude vs GPT vs Gemini | [`18-ai-agent-drone/`](18-ai-agent-drone/) | https://youtu.be/Sw2J-0_GIr0 |
+| VTOL with PX4, 12. Fly a VTOL with ROS 2 in Python | [`vtol-12-ros2/`](vtol-12-ros2/) | https://youtu.be/l4F2-tbSbOE |
 
 Everything runs in simulation (PX4 SITL + Gazebo). Test on a real drone only after it works in simulation,
 and first without propellers.
